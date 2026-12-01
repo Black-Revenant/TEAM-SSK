@@ -1,13 +1,13 @@
 👑 TEAM SSK — SSK VILLAN
 
-BIZON KING | INDIA TOP 1 | TAMIL NADU
+BIZON KING | INDIA Region TOP 1 S37 | TAMIL NADU
 
 Dedication. Consistency. Legacy.
 
-"Version" (https://img.shields.io/badge/Version-10.0-gold?style=for-the-badge)
-"Status" (https://img.shields.io/badge/Status-Final-success?style=for-the-badge)
-"Gaming" (https://img.shields.io/badge/Game-Free%20Fire%20MAX-orange?style=for-the-badge)
-"Hosting" (https://img.shields.io/badge/Hosting-GitHub%20Pages-blue?style=for-the-badge)
+[Version] (https://img.shields.io/badge/Version-10.0-gold?style=for-the-badge)
+[Status] (https://img.shields.io/badge/Status-Final-success?style=for-the-badge)
+[Gaming] (https://img.shields.io/badge/Game-Free%20Fire%20MAX-orange?style=for-the-badge)
+[Hosting] (https://img.shields.io/badge/Hosting-GitHub%20Pages-blue?style=for-the-badge)
 
 🌐 Official Website
 
@@ -26,23 +26,23 @@ The platform preserves competitive rankings, weapon mastery achievements, histor
 🏆 Major Achievements
 
 Achievement| Record
-Season 50 Regional Ranking| Top 1
-Season 50 Ranking Points| 212,634
-India Bizon Weapon Glory| Top 1
-Bizon Weapon Mastery| Level 237
-Bizon Eliminations| 131,430
+Season 37 Grandmaster III — Region #1
+Season 40 Grandmaster VI — Region #2
+Season 50 Br Region Top 1 -212,634 Points
+India Bizon Weapon Glory Top 1
+Bizon Weapon Mastery Level 230+ 
+Bizon Gun Only Eliminations| 131,430
 Highest Bizon Glory Score| 280,260
-Bizon Region Titles| 71
-Account Level| 100
-Season 37| Grandmaster III — Badge #1
-Season 40| Grandmaster VI — Badge #2
+Bizon India Top 1 |
+Account Level| 100 Own id 0 to 100 push
+
 
 🔥 The Bizon King Legacy
 
 SSK VILLAN's dedication to the Bizon is reflected in his documented weapon mastery and elimination achievements.
 
 - 131,430 eliminations using the Bizon.
-- Weapon Mastery Level 237.
+- Weapon Mastery Level 230+.
 - India Top 1 Bizon Weapon Glory.
 - 71 regional weapon titles.
 - Claimed worldwide mastery record in 2025, pending independent confirmation.
@@ -79,10 +79,10 @@ Their community contributions help preserve the journey of SSK VILLAN within the
 
 ⚙️ Technologies Used
 
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+[HTML5] (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+[CSS3] (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+[JavaScript] (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+[GitHub] (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 The website is built using lightweight frontend technologies without requiring a backend, database or paid hosting service.
 
@@ -118,7 +118,7 @@ Co-Founder of TEAM SSK
 
 Website design, development, achievement documentation, digital preservation and search engine optimization.
 
-"GitHub Profile — Black-Revenant" (https://github.com/Black-Revenant)
+[GitHub Profile — Black-Revenant] (https://github.com/Black-Revenant)
 
 ⚠️ Disclaimer
 
