@@ -1,17 +1,141 @@
-TEAM SSK V9
+👑 TEAM SSK — SSK VILLAN
 
-Extract all files into the root of Black-Revenant/TEAM-SSK. Enable GitHub Pages from main / root. Expected URL: https://black-revenant.github.io/TEAM-SSK/
+BIZON KING | INDIA TOP 1 | TAMIL NADU
 
-16 evidence images; 24 owner-supplied community links, not independently verified. No YouTube metrics.
-Submit sitemap.xml to Google Search Console after deployment.
+Dedication. Consistency. Legacy.
 
-V7: Added Bizon Weapon Mastery Level 237 screenshot; 2025 and world-record claim are player-reported.
+"Version" (https://img.shields.io/badge/Version-10.0-gold?style=for-the-badge)
+"Status" (https://img.shields.io/badge/Status-Final-success?style=for-the-badge)
+"Gaming" (https://img.shields.io/badge/Game-Free%20Fire%20MAX-orange?style=for-the-badge)
+"Hosting" (https://img.shields.io/badge/Hosting-GitHub%20Pages-blue?style=for-the-badge)
 
+🌐 Official Website
 
-V8: Added the player-submitted Bizon Level 237 YouTube Short adjacent to the mastery screenshot. Video content could not be independently reviewed.
+https://black-revenant.github.io/TEAM-SSK/
 
-V9: Added 131,430 Bizon eliminations screenshot; replaced the old mastery video with a shared reference for both achievements. 18 evidence images. Video not independently reviewed.
+---
 
+📖 About TEAM SSK
 
-## V10 final
-Premium responsive redesign, evidence lightbox, searchable community references. Upload all files including app.js and images/ to GitHub Pages root.
+TEAM SSK is a gaming community representing dedication, competitive excellence and passion for Free Fire and Free Fire MAX.
+
+This website serves as a digital achievement archive dedicated to SSK VILLAN (SSK வில்லன்), popularly known within his gaming community as Bizon King.
+
+The platform preserves competitive rankings, weapon mastery achievements, historical records, community recognition and supporting visual evidence.
+
+🏆 Major Achievements
+
+Achievement| Record
+Season 50 Regional Ranking| Top 1
+Season 50 Ranking Points| 212,634
+India Bizon Weapon Glory| Top 1
+Bizon Weapon Mastery| Level 237
+Bizon Eliminations| 131,430
+Highest Bizon Glory Score| 280,260
+Bizon Region Titles| 71
+Account Level| 100
+Season 37| Grandmaster III — Badge #1
+Season 40| Grandmaster VI — Badge #2
+
+🔥 The Bizon King Legacy
+
+SSK VILLAN's dedication to the Bizon is reflected in his documented weapon mastery and elimination achievements.
+
+- 131,430 eliminations using the Bizon.
+- Weapon Mastery Level 237.
+- India Top 1 Bizon Weapon Glory.
+- 71 regional weapon titles.
+- Claimed worldwide mastery record in 2025, pending independent confirmation.
+
+These achievements are supported by in-game screenshots and community-submitted video references.
+
+🤝 Community Recognition
+
+The website includes references to reactions, congratulations and gaming encounters involving creators such as:
+
+- MKM YT
+- VJ Tamilan
+- JSM Bro
+- Nora Gaming
+- Redux M10 Gaming
+- Naan Shinchan
+- Devil MD
+
+Their community contributions help preserve the journey of SSK VILLAN within the Tamil and Indian Free Fire gaming community.
+
+💻 Website Features
+
+- Premium black-and-gold esports design.
+- Responsive mobile and desktop interface.
+- Interactive achievement dashboard.
+- Fullscreen screenshot evidence gallery.
+- Searchable community video references.
+- Historical season achievement archive.
+- SEO-optimized website architecture.
+- JSON-LD structured data.
+- Social media sharing metadata.
+- Optimized image loading.
+- GitHub Pages compatibility.
+
+⚙️ Technologies Used
+
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+The website is built using lightweight frontend technologies without requiring a backend, database or paid hosting service.
+
+📂 Project Structure
+
+TEAM-SSK/
+├── index.html
+├── style.css
+├── app.js
+├── icon.svg
+├── robots.txt
+├── sitemap.xml
+├── README.md
+└── images/
+
+🔍 Evidence & Transparency
+
+This project preserves 18 achievement evidence images alongside public social media references.
+
+Screenshot-backed achievements are distinguished from community-submitted claims. Third-party video statements and worldwide record claims are not presented as independently certified records.
+
+📱 Official Social Media
+
+YouTube: "SSK VILLAN YT" (https://www.youtube.com/@sskvillanyt)
+
+GitHub: "TEAM SSK Repository" (https://github.com/Black-Revenant/TEAM-SSK)
+
+👨‍💻 Website Creator
+
+SSK SPIDY
+
+Co-Founder of TEAM SSK
+
+Website design, development, achievement documentation, digital preservation and search engine optimization.
+
+"GitHub Profile — Black-Revenant" (https://github.com/Black-Revenant)
+
+⚠️ Disclaimer
+
+This is an independent gaming achievement portfolio and is not officially affiliated with, sponsored by or endorsed by Garena.
+
+Free Fire, Free Fire MAX and their associated assets belong to their respective copyright owners.
+
+Third-party videos and community references remain the property of their respective creators.
+
+---
+
+👑 THE LEGACY CONTINUES
+
+Rankings may reset. Achievements become history. Dedication becomes legacy.
+
+TEAM SSK — Built on dedication. Remembered for achievements.
+
+© 2026 TEAM SSK. All rights reserved to their respective owners.
+
+Designed and developed by SSK SPIDY — Co-Founder of TEAM SSK.
