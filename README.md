@@ -32,15 +32,16 @@ The platform preserves competitive rankings, weapon mastery achievements, histor
 🏆 Major Achievements
 
 | Achievement| Record |
-| Season 37 | Grandmaster III — Region #1 |
-| Season 40 | Grandmaster VI — Region #2 |
-| Season 50 | Br Region Top 1 -212,634 Points |
+| Season 37 - Grandmaster III — Region #1 |
+| Season 40 - Grandmaster VI — Region #2 |
+| Season 50 - Br Region Top 1 -212,634 Points |
 | India Bizon Weapon Glory Top 1 |
 | Bizon Weapon Mastery Level 230+ |
-| Bizon Gun Only Eliminations| 131,430 | 
-| Highest Bizon Glory Score| 280,260 |
+| Bizon Gun Only Eliminations - 131,430 | 
+| Highest Bizon Glory Score - 280,260 |
 | Bizon India Top 1 |
 | Account Level| 100 Own id 0 to 100 push |
+| br S36 to s42 Continuous 100k br Points With id Blocklist |
 
 
 🔥 The Bizon King Legacy
